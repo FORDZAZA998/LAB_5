@@ -45,6 +45,7 @@ public class AddNoteActivity extends AppCompatActivity {
                 String strOfDate = new Date().toString();
 
                 TextNote textNote1 = new TextNote(strOfTitle, strOfDate, strOfContent);
+
                 showNote.setText(textNote1.display());
             }
         });

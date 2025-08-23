@@ -1,29 +1,29 @@
 package com.example.myapplication;
 
 public abstract class User {
-    private String name;
-    private String userId;
+    private String titleOfTextNote, contentOfTextNote;
+
 
     public User(String name, String userId) {
-        this.name = name;
-        this.userId = userId;
+        this.titleOfTextNote = name;
+        this.contentOfTextNote = userId;
     }
 
     // Encapsulation
     public String getName() {
-        return name;
+        return titleOfTextNote;
     }
 
     public void setName(String name) {
-        this.name = name;
+        this.titleOfTextNote = name;
     }
 
     public String getUserId() {
-        return userId;
+        return contentOfTextNote;
     }
 
     public void setUserId(String userId) {
-        this.userId = userId;
+        this.contentOfTextNote = userId;
     }
 
     // Abstraction
